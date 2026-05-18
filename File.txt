@@ -1,0 +1,1 @@
+Let me check all instances:Everything looks uppercase already on my end. The file you have in Xcode might be the old version — replace it with this one:**Replace `Tactra.storekit`**Delete the old one in Xcode, drag this in, uncheck "Add to targets", verify the scheme is still pointing to it, then build.

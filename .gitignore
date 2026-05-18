@@ -1,0 +1,81 @@
+cat > .gitignore << 'EOF'
+# Xcode
+xcuserdata/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+timeline.xctimeline
+playground.xcworkspace
+.build/
+Carthage/Build/
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# macOS
+.DS_Store
+SlateTracker/.DS_Store
+SlateTracker/Views/.DS_Store
+SlateTracker/Views/Dashboard/.DS_Store
+
+# Xcode project
+SlateTracker.xcodeproj/project.pbxproj
+
+# Archive zips
+Archive.zip
+after ipad build bugs to fix.zip
+before fooling around with ipad stuff.zip
+
+# Screenshots
+screenshots/ipaad/ipad1.png
+screenshots/ipaad/ipad2.png
+screenshots/ipaad/ipad3.png
+screenshots/ipaad/ipad4.png
+screenshots/ipaad/ipad5.png
+screenshots/ipaad/ipad6.png
+screenshots/ipaad/ipad7.png
+screenshots/ipaad/ipad8.png
+EOF
+.DS_Store
+icon/icon suite/AppIcon.icns
+icon/icon suite/AppIcon.iconset/icon_1024x1024.png
+icon/icon suite/AppIcon.iconset/icon_128x128.png
+icon/icon suite/AppIcon.iconset/icon_128x128@2x.png
+icon/icon suite/AppIcon.iconset/icon_16x16.png
+icon/icon suite/AppIcon.iconset/icon_16x16@2x.png
+icon/icon suite/AppIcon.iconset/icon_256x256.png
+icon/icon suite/AppIcon.iconset/icon_256x256@2x.png
+icon/icon suite/AppIcon.iconset/icon_32x32.png
+icon/icon suite/AppIcon.iconset/icon_32x32@2x.png
+icon/icon suite/AppIcon.iconset/icon_512x512.png
+icon/icon suite/AppIcon.iconset/icon_512x512@2x.png
+icon/icon suite/AppIcon.iconset/icon_64x64.png
+icon/icon suite/AppIcon.iconset/icon_64x64@2x.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_1024x1024.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_128x128.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_16x16.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_256x256 1.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_256x256.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_32x32 1.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_32x32.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_512x512 1.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_512x512.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_64x64.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/SlateTracker Icon 1.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/SlateTracker Icon 2.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_1024x1024.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_128x128.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_16x16.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_256x256 1.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_256x256.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_32x32 1.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_32x32.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_512x512 1.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_512x512.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_64x64.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/SlateTracker Icon 1.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/SlateTracker Icon 2.png
+SlateTrackerMac/Assets.xcassets/AppIcon.appiconset/icon_128x128.png
+.DS_Store

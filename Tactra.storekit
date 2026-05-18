@@ -1,0 +1,313 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "Tactra",
+  "nonConsumableProducts" : [
+
+  ],
+  "nonRenewingSubscriptionProducts" : [
+
+  ],
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_askToBuyEnabled" : false,
+    "_billingGracePeriodEnabled" : false,
+    "_billingIssuesEnabled" : false,
+    "_disableDialogs" : false,
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_renewalBillingIssuesEnabled" : false,
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ],
+    "_timeRate" : 0
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "com.jbhentertainment.tactra.subscriptions",
+      "localizations" : [
+
+      ],
+      "name" : "Tactra",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "0.99",
+          "familyShareable" : false,
+          "groupNumber" : 4,
+          "internalID" : "lite_monthly",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "2 projects, 6 recipients, 18 submissions. Full dashboard, notifications, backup & restore.",
+              "displayName" : "Lite Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.jbhentertainment.Tactra.lite.monthly.v2",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Lite Monthly",
+          "subscriptionGroupID" : "com.jbhentertainment.tactra.subscriptions",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "10.99",
+          "familyShareable" : false,
+          "groupNumber" : 4,
+          "internalID" : "lite_yearly",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "2 projects, 6 recipients, 18 submissions. Full dashboard, notifications, backup & restore. Save 15% vs monthly.",
+              "displayName" : "Lite Yearly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.jbhentertainment.Tactra.lite.yearly.v2",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Lite Yearly",
+          "subscriptionGroupID" : "com.jbhentertainment.tactra.subscriptions",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "3.99",
+          "familyShareable" : false,
+          "groupNumber" : 3,
+          "internalID" : "standard_monthly",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlimited projects, recipients, and submissions. Full dashboard, notifications, backup & restore.",
+              "displayName" : "Standard Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.jbhentertainment.Tactra.standard.monthly.v2",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Standard Monthly",
+          "subscriptionGroupID" : "com.jbhentertainment.tactra.subscriptions",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "40.99",
+          "familyShareable" : false,
+          "groupNumber" : 3,
+          "internalID" : "standard_yearly",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlimited projects, recipients, and submissions. Full dashboard, notifications, backup & restore. Save 15% vs monthly.",
+              "displayName" : "Standard Yearly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.jbhentertainment.Tactra.standard.yearly.v2",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Standard Yearly",
+          "subscriptionGroupID" : "com.jbhentertainment.tactra.subscriptions",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "6.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "pro_monthly",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Everything in Standard plus archive, reports, import from contacts, and upcoming features.",
+              "displayName" : "Pro Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.jbhentertainment.Tactra.pro.monthly.v2",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Pro Monthly",
+          "subscriptionGroupID" : "com.jbhentertainment.tactra.subscriptions",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "71.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "pro_yearly",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Everything in Standard plus archive, reports, import from contacts, and upcoming features. Save 15% vs monthly.",
+              "displayName" : "Pro Yearly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.jbhentertainment.Tactra.pro.yearly.v2",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Pro Yearly",
+          "subscriptionGroupID" : "com.jbhentertainment.tactra.subscriptions",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "9.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "allplatforms_monthly",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Everything in Pro across iPhone, iPad, and Mac.",
+              "displayName" : "All Platforms Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.jbhentertainment.Tactra.allplatforms.monthly.v2",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "All Platforms Monthly",
+          "subscriptionGroupID" : "com.jbhentertainment.tactra.subscriptions",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "101.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "allplatforms_yearly",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Everything in Pro across iPhone, iPad, and Mac. Save 15% vs monthly.",
+              "displayName" : "All Platforms Yearly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.jbhentertainment.Tactra.allplatforms.yearly.v2",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "All Platforms Yearly",
+          "subscriptionGroupID" : "com.jbhentertainment.tactra.subscriptions",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
